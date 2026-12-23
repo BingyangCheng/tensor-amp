@@ -206,14 +206,17 @@ bash scripts/verify.sh</code></pre></div>
 <dialog id="download" aria-labelledby="dl-title">
   <form method="dialog"><button class="icon-button" aria-label="Close"><svg class="ico close" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></form>
   <h2 id="dl-title">Research code</h2>
-  <p>The package includes the MATLAB simulations, Python analysis, Lean 4 proof and saved results for all 12 figures.</p>
-  <a class="button primary" href="assets/files/tensor-amp-code.zip" download><svg class="ico box" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 9 5v10l-9 5-9-5V7l9-5Zm0 20V12m9-5-9 5-9-5m4.5-2.5 9 5"/></svg>Download ZIP · 8.2 MB</a>
+  <p>Browse the latest code on GitHub or download a snapshot of the MATLAB simulations, Python analysis, Lean 4 proof and saved results for all 12 figures.</p>
+  <div class="code-actions">
+    <a class="button primary" href="https://github.com/BingyangCheng/Tensor_AMP_SE" target="_blank" rel="noopener">View on GitHub<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 18 6M6 6h12v12"/></svg></a>
+    <a class="button" href="assets/files/tensor-amp-code.zip" download><svg class="ico box" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 9 5v10l-9 5-9-5V7l9-5Zm0 20V12m9-5-9 5-9-5m4.5-2.5 9 5"/></svg>Download ZIP · 8.2 MB</a>
+  </div>
   <div class="terminal"><div class="code-head">Reproduce from saved data <button class="copy" data-copy type="button"><svg class="ico copy" viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V4a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h1"/></svg><svg class="ico check" viewBox="0 0 24 24" aria-hidden="true"><path d="m4 12 5 5 11-11"/></svg><span>Copy</span></button></div><pre><code>python -m pip install -r python/requirements-figures.txt
 python scripts/redraw_reference.py
 python python/summarize_comparisons.py --reference
 python python/summarize_paper_metrics.py --reference</code></pre></div>
-  <p class="note">Run inside the extracted folder with Python 3.10. The saved results include all 450 finite-size runs in NumPy format.</p>
-  <p class="note">After extraction, open <code>docs/REPRODUCING.md</code> for experiment settings and commands.</p>
+  <p class="note">Run these commands with Python 3.10 from the root of the cloned repository or extracted ZIP. The saved results include all 450 finite-size runs in NumPy format.</p>
+  <p class="note">See <code>docs/REPRODUCING.md</code> for experiment settings and commands.</p>
   <a class="text-link code-license" href="assets/files/LICENSE" download>MIT license</a>
 </dialog>
 <dialog id="numbers" aria-labelledby="numbers-title">

@@ -131,7 +131,7 @@ dialog{color:var(--text);background:var(--paper);border:none;padding:2.25rem;wid
 dialog::backdrop{background:#0d183968;backdrop-filter:blur(4px)}
 dialog form{position:absolute;right:1rem;top:1rem}
 dialog h2{font-size:2.2rem;margin:0 2rem 1rem 0}
-dialog .button{margin-top:1.4rem}
+.code-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:1.4rem}
 #download .note code{font:.91em var(--mono);overflow-wrap:anywhere;color:var(--ink)}
 .code-license{margin-top:1rem}
 body:has(dialog[open]){overflow:hidden}
@@ -201,6 +201,7 @@ body:has(dialog[open]){overflow:hidden}
  .licenses{order:1;flex-basis:100%}
 }
 @media(max-width:535px){
+ .code-actions{flex-direction:column;gap:9px}
  .actions{display:grid;width:100%;grid-template-columns:1fr 1fr}
  .button{font-size:.95rem;padding-inline:.6rem;height:44px}
  .tabs{display:grid;grid-template-columns:repeat(3,1fr);width:100%}
