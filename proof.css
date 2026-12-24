@@ -69,7 +69,6 @@
   .walk-steps span {width:25px;height:25px}
   .walk-options button {padding-inline:.62rem}
   #walk-caption {font-size:.89rem}
-  #nav {gap:clamp(.8rem,2vw,1.6rem)}
 }
 @media(max-width:940px) {
   .walk-body {display:flex;flex-direction:column;gap:1.65rem;align-items:stretch}
